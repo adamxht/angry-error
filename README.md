@@ -1,5 +1,5 @@
 # Angry Errors
-Override python's built in error classes to print angrier error messages so you will make less mistakes and improve as a programmer.
+Just a fun repo for killing time. Override python's built in error classes to print angrier error messages so you will make less mistakes and improve as a programmer.
 
 ## Setup
 1. Clone this repo
